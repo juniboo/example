@@ -5,7 +5,7 @@ public class HelloNumbers {
         while (x < 10) {
             total = total + x;
             x = x + 1;
-        System.out.print(total+" ");
+        System.out.print(total+"  ");
 		}
     }
 }
